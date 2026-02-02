@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IBM Courses - Floating Cards</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f3f4f6;
+            margin: 0;
+            padding: 30px;
+        }
+
+        .menu-wrapper {
+            width: 320px;
+            float: left;
+        }
+
+        .header {
+            background: linear-gradient(90deg, #2b5876 0%, #4e4376 100%);
+            color: white;
+            padding: 15px;
+            border-radius: 6px;
+            text-align: center;
+            font-weight: 700;
+            font-size: 14px;
+            margin-bottom: 15px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        ul {
+            list-style-type: none;
+            margin: 0;
+            padding: 0;
+        }
+
+        li {
+            background-color: white;
+            /* Padding moved to <a> tag below */
+            padding: 0; 
+            margin-bottom: 8px;
+            border-radius: 6px;
+            font-size: 12px;
+            box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+            transition: transform 0.2s, box-shadow 0.2s, border-left 0.2s;
+            border-left: 4px solid transparent;
+            line-height: 1.4;
+        }
+
+        /* NEW CSS: Makes the whole card clickable */
+        li a {
+            display: block;
+            padding: 12px 15px;      /* Padding acts as the box size */
+            text-decoration: none;   /* Removes default underline */
+            color: #4a4a4a;          /* Inherits grey color */
+            width: 100%;             /* Fills the width */
+            box-sizing: border-box;  /* Ensures padding fits correctly */
+        }
+
+        /* Hover Effect */
+        li:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+            border-left: 4px solid #4e4376;
+        }
+
+        /* Text Color Change on Hover */
+        li:hover a {
+            color: #000;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="menu-wrapper">
+        <div class="header">IBM COURSES</div>
+        <ul>
+            <li><a href="ibm-app-connect-enterprise-ace-v11-training.html">IBM APP Connect Enterprise (ACE) V11 Training</a></li>
+            <li><a href="ibm-apm-training.html">IBM APM Training</a></li>
+            <li><a href="ibm-cics-training.html">IBM CICS Training</a></li>
+            <li><a href="ibm-appscan-training.html">IBM AppScan Training</a></li>
+            <li><a href="ibm-security-directory-server-training.html">IBM Security Directory Server Training</a></li>
+            <li><a href="ibm-engineering-workflow-management-training.html">IBM Engineering Workflow Management Training</a></li>
+            <li><a href="ibm-i2-analysts-notebook-training.html">IBM i2 Analyst's Notebook Training</a></li>
+            <li><a href="ibm-i2-ibase-training.html">IBM i2 iBase Training</a></li>
+            <li><a href="ibm-igi-training.html">IBM IGI Training</a></li>
+            <li><a href="ibm-maas360-training.html">IBM MaaS360 Training</a></li>
+            <li><a href="ibm-rexx-training.html">IBM REXX Training</a></li>
+            <li><a href="ibm-cmod-training.html">IBM CMOD Training</a></li>
+            <li><a href="ibm-security-directory-integrator-training.html">IBM Security Directory Integrator Training</a></li>
+            <li><a href="ibm-api-lifecycle-governance-training.html">IBM API Lifecycle Governance Training</a></li>
+            <li><a href="ibm-blockchain-hyperledger-fabric-fast-track-training.html">IBM Blockchain Hyperledger Fabric Fast Track Training</a></li>
+            <li><a href="ibm-advanced-docker-for-power-systems-training.html">IBM Advanced Docker for Power Systems Training</a></li>
+            <li><a href="ibm-aix-training.html">IBM AIX Training</a></li>
+            <li><a href="ibm-rational-clear-quest-training.html">IBM Rational Clear Quest Training</a></li>
+            <li><a href="ibm-clearcase-ucm-training.html">IBM ClearCase UCM Training</a></li>
+            <li><a href="ibm-infosphere-mdm-training.html">IBM InfoSphere MDM Training</a></li>
+            <li><a href="ibm-openpages-training.html">IBM OpenPages Training</a></li>
+            <li><a href="ibm-rational-rhapsody-training.html">IBM Rational Rhapsody Training</a></li>
+            <li><a href="ibm-rational-doors-next-generation-training.html">IBM Rational DOORS Next Generation Training</a></li>
+            <li><a href="ibm-spectrum-protect-training.html">IBM Spectrum Protect Training</a></li>
+            <li><a href="ibm-web-content-manager-training.html">IBM Web Content Manager Training</a></li>
+            <li><a href="ibm-db2-training.html">IBM Db2 Training</a></li>
+            <li><a href="ibm-tivoli-storage-manager-training.html">IBM Tivoli Storage Manager Training</a></li>
+            <li><a href="ibm-business-automation-workflow-training.html">IBM business automation workflow training</a></li>
+            <li><a href="ibm-mq-for-zos-training.html">IBM MQ for Z/OS Training</a></li>
+            <li><a href="ibm-zvm-training.html">IBM z/VM Training</a></li>
+            <li><a href="ibm-blueworks-live-training.html">IBM blueworks live training</a></li>
+            <li><a href="ibm-watson-supply-chain-insights-training.html">IBM Watson Supply Chain Insights Training</a></li>
+            <li><a href="ibm-agent-builder-training.html">IBM Agent Builder Training</a></li>
+            <li><a href="ibm-netezza-training.html">IBM Netezza Training</a></li>
+            <li><a href="ibm-websphere-process-server-training.html">IBM WebSphere Process Server Training</a></li>
+            <li><a href="ibm-bpm-training.html">IBM BPM Training</a></li>
+            <li><a href="ibm-infosphere-quality-stage.html">IBM InfoSphere Quality Stage</a></li>
+            <li><a href="ibm-information-analyzer.html">IBM Information Analyzer</a></li>
+            <li><a href="ibm-endpoint-manager.html">IBM Endpoint Manager</a></li>
+            <li><a href="ibm-tivoli-monitoring.html">IBM Tivoli Monitoring</a></li>
+            <li><a href="ibm-cognos-icm-building-reports.html">IBM Cognos ICM Building Reports</a></li>
+            <li><a href="ibm-cognos-transformer-design-olap-models.html">IBM Cognos Transformer Design OLAP Models</a></li>
+            <li><a href="ibm-netcool-operations.html">IBM Netcool Operations</a></li>
+            <li><a href="ibm-worklight-training.html">IBM Worklight Training</a></li>
+            <li><a href="ibm-curam-developer.html">IBM Curam Developer</a></li>
+            <li><a href="ibm-identity-manager-training.html">IBM Identity Manager Training</a></li>
+            <li><a href="ibm-datapower-training.html">IBM Datapower Training</a></li>
+            <li><a href="ibm-rtc-training.html">IBM RTC Training</a></li>
+            <li><a href="ibm-operational-decision-manager-training.html">IBM Operational Decision Manager Training</a></li>
+            <li><a href="ibm-sterling-gentran-server-training.html">IBM Sterling Gentran Server Training</a></li>
+            <li><a href="ibm-sterling-secure-proxy-training.html">IBM Sterling Secure Proxy Training</a></li>
+            <li><a href="ibm-sterling-file-gateway-training.html">IBM Sterling File Gateway Training</a></li>
+            <li><a href="ibm-transformation-extender-training.html">IBM Transformation Extender Training</a></li>
+            <li><a href="ibm-global-mailbox-training.html">IBM Global Mailbox Training</a></li>
+            <li><a href="ibm-bigfix-training.html">IBM BigFix Training</a></li>
+            <li><a href="ibm-tririga-training.html">IBM TRIRIGA Training</a></li>
+            <li><a href="ibm-guardium-training.html">IBM Guardium Training</a></li>
+            <li><a href="ibm-sametime-training.html">IBM Sametime Training</a></li>
+            <li><a href="ibm-sterling-oms-training.html">IBM Sterling OMS Training</a></li>
+            <li><a href="ibm-sterling-b2b-integrator-training.html">IBM Sterling B2B Integrator Training</a></li>
+            <li><a href="ibm-bluemix-training.html">IBM Bluemix Training</a></li>
+            <li><a href="ibm-maximo-training.html">IBM Maximo Training</a></li>
+            <li><a href="ibm-qradar-siem-training.html">IBM QRadar SIEM Training</a></li>
+            <li><a href="ibm-isam-training.html">IBM ISAM Training</a></li>
+            <li><a href="ibm-partner-engagement-manager-training.html">IBM Partner Engagement Manager TRAINING</a></li>
+            <li><a href="ibm-guard.html">IBM Guard</a></li>
+        </ul>
+    </div>
+
+</body>
+</html>
